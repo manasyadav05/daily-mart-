@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DailyMart - Online Shopping Store</title>
+  <link rel="stylesheet" href="ps1.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>Daily<span>Mart</span></h1>
+
+    <input type="text" id="searchBox" placeholder="Search products by name...">
+
+    <button id="cartBtn">
+      Cart (<span id="cartCount">0</span>) - ₹<span id="cartTotal">0.00</span>
+    </button>
+  </div>
+
+  <div class="banner">
+    <h2>Welcome to DailyMart</h2>
+    <p>Your one stop online shop for beauty, groceries, furniture, fashion and much more!</p>
+  </div>
+
+  <div id="cartSection" class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <p>Total Items: <span id="cartCount2">0</span></p>
+    <p>Total Price: ₹<span id="cartTotal2">0.00</span></p>
+    <button id="clearCartBtn">Clear Cart</button>
+  </div>
+
+  <div class="main">
+
+    <div class="top-bar">
+      <select id="categorySelect">
+        <option value="all">All Categories</option>
+      </select>
+
+      <select id="sortSelect">
+        <option value="none">Sort By</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="az">Name: A to Z</option>
+      </select>
+    </div>
+
+    <p id="countText" class="count-text"></p>
+
+    <p id="loadingMsg" class="loading">Loading products... please wait</p>
+    <div id="errorMsg" class="error">
+      <p>Oops! Could not load the products.</p>
+      <button onclick="getProducts()">Try Again</button>
+    </div>
+
+    <div id="products" class="products"></div>
+
+    <p id="noProducts" class="loading">No products found.</p>
+
+    <button id="loadMoreBtn">Load More</button>
+
+  </div>
+
+  <div class="footer">
+    <p>DailyMart | Made by me | Data from dummyjson.com</p>
+  </div>
+
+  <script src="ps1.js"></script>
+</body>
+</html>
