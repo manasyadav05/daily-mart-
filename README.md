@@ -28,9 +28,9 @@ A lightweight, responsive front-end e-commerce web application built with vanill
 
 ## Project Structure
 
-    ├── mini.html   # Page markup, header, cart section, filter bar, product grid & footer
-    ├── mini.css    # Styling, product cards, hover animations & responsive breakpoints
-    └── mini.js     # API integration, INR price conversion, filter/sort logic & cart management
+    ├── index.html   # Main page layout, header, cart section, filter bar, and product grid
+    ├── style.css    # Styling, product cards, hover transitions, and responsive layout rules
+    └── script.js    # API fetching, INR price conversion, search/filter/sort, and cart logic
 
 ---
 
@@ -38,18 +38,18 @@ A lightweight, responsive front-end e-commerce web application built with vanill
 
 No build tools, package managers, or backend setup required:
 
-1. Clone or download this repository to your local machine:
+1. Clone or download this repository:
    ```bash
    git clone <your-repository-url>
    ```
-2. Ensure `mini.html`, `mini.css`, and `mini.js` are in the same directory.
-3. Open `mini.html` directly in any web browser (or run via VS Code **Live Server**).
+2. Ensure `index.html`, `style.css`, and `script.js` are in the same directory.
+3. Open `index.html` directly in any web browser (or run via VS Code **Live Server**).
 
 ---
 
 ## Configuration
 
-You can customize core settings at the top of `mini.js`:
+Core settings at the top of `script.js`:
 
 - `API_URL` — Product endpoint URL (default: `"https://dummyjson.com/products?limit=100"`)
 - `dollarToRupee` — USD to INR conversion rate multiplier (default: `92`)
